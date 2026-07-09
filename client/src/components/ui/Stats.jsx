@@ -24,7 +24,7 @@ function Stats() {
         {stats.map((item) => (
           <div
             key={item.label}
-            className="rounded-2xl border border-slate-800 bg-slate-900 p-6 text-center"
+            className="rounded-2xl border border-slate-800 bg-slate-900/70 p-8 text-center transition-all duration-300 hover:-translate-y-3 hover:border-purple-500 hover:shadow-xl hover:shadow-purple-500/10"
           >
             <h2 className="text-3xl font-bold text-purple-500">
               {item.number}

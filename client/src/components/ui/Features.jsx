@@ -45,7 +45,7 @@ function Features() {
         {features.map((feature) => (
           <div
             key={feature.title}
-            className="rounded-2xl border border-slate-800 bg-slate-900 p-6 transition-all duration-300 hover:-translate-y-2 hover:border-purple-500"
+            className="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition-all duration-300 hover:-translate-y-3 hover:border-purple-500 hover:shadow-xl hover:shadow-purple-500/10"
           >
             <div className="text-5xl">
               {feature.icon}

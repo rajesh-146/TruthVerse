@@ -1,6 +1,6 @@
 function Footer() {
   return (
-    <footer className="border-t border-slate-800 mt-24">
+    <footer className="mt-24 border-t border-slate-800 bg-slate-950">
       <div className="mx-auto max-w-7xl px-6 py-12">
 
         <div className="grid gap-10 md:grid-cols-3">
