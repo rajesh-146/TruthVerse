@@ -2,6 +2,7 @@ import Navbar from "../components/layout/Navbar";
 import Hero from "../components/ui/Hero";
 import Stats from "../components/ui/Stats";
 import Features from "../components/ui/Features";
+import HowItWorks from "../components/ui/HowItWorks";
 
 function LandingPage() {
   return (
@@ -12,6 +13,7 @@ function LandingPage() {
         <Hero />
         <Stats />
         <Features />
+        <HowItWorks />
       </main>
     </div>
   );
