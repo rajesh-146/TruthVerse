@@ -20,7 +20,7 @@ function Hero() {
           <br />
           Laugh.
           <br />
-          <span className="bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent">
+          <span className="bg-linear-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent">
             Connect.
           </span>
         </h1>
